@@ -62,6 +62,7 @@ The global **Enterprise Quality Management Software (EQMS)** market size is esti
 | **[QT9 QMS](https://qt9software.com/)** | **~$10M Annual Revenue**<br>(Private / Bootstrapped) | Starts at **~$2,200 / user / year** (anchor estimate) | **Free Trial Available** (full-featured free trial provided) | Modular cloud QMS offering document control, CAPA, audits, calibration, and training management. |
 | **[ComplianceQuest](https://www.compliancequest.com/)** | **~$10M Annual Revenue**<br>(Built on Salesforce) | Custom Quote (per user / module pricing) | **No Free Trial** (personalized demo on request) | Salesforce-native eQMS leveraging AI for document management, CAPA, and supplier quality. |
 | **[Qualtrax](https://www.qualtrax.com/)** | **~$8M Annual Revenue**<br>(Ideagen Group) | Custom Quote (based on user licenses) | **No Free Trial** (custom demo & evaluation available) | Compliance and document control software specialized for testing laboratories and quality audits. |
+| **[Seal](https://seal.run/)** | **Private (Opvia Ltd., Y Combinator)** | Transparent tiered licensing ([seal.run/pricing](https://seal.run/pricing)) | **Interactive browser tour & 48h configured pilot** | AI-native 21 CFR Part 11, ISO 13485 & FDA QMSR unified platform covering eQMS, eBR/DHR, QC LIMS, ELN and CSA validation. |
 
 ---
 
@@ -80,6 +81,7 @@ The global **Enterprise Quality Management Software (EQMS)** market size is esti
 | **[GSTT-CSC SaMD QMS Template](https://github.com/GSTT-CSC/QMS-Template)** | [![Stars](https://img.shields.io/github/stars/GSTT-CSC/QMS-Template?style=social&color=white)](https://github.com/GSTT-CSC/QMS-Template/stargazers) | MIT | ISO 13485 audited QMS template for Software as a Medical Device (SaMD) by NHS Guy's & St Thomas'. |
 | **[QAtrial Quality Platform](https://github.com/MeyerThorsten/QAtrial)** | [![Stars](https://img.shields.io/github/stars/MeyerThorsten/QAtrial?style=social&color=white)](https://github.com/MeyerThorsten/QAtrial/stargazers) | AGPL-3.0 | Open-source web platform for design control, test management, CAPA, and audit trails in regulated sectors. |
 | **[DearAuditor QMS Baseline](https://github.com/AliakseiT/dearauditor-qms-baseline)** | [![Stars](https://img.shields.io/github/stars/AliakseiT/dearauditor-qms-baseline?style=social&color=white)](https://github.com/AliakseiT/dearauditor-qms-baseline/stargazers) | MIT | Git-native eQMS template enforcing ISO 13485, ISO 14971, and IEC 62304 workflows via GitHub PRs & Actions. |
+| **[FDA & EU GxP Open Datasets (Seal)](https://github.com/opvia/fda-gxp-datasets)** | [![Stars](https://img.shields.io/github/stars/opvia/fda-gxp-datasets?style=social&color=white)](https://github.com/opvia/fda-gxp-datasets/stargazers) | CC0-1.0 | Weekly-refreshed public CSV & JSON datasets for FDA QMSR (ISO 13485) Form 483 citations, 57,592 Class III PMAs, 9,389 510(k) clearances, 7,106 FDA device product codes, 22 EU MDR Annex VIII rules, warning letters, and recalls. |
 
 ### 🛠️ Hybrid Implementation Frameworks
 * **Git-Based Documentation Scaffolds**: Enforce review discipline for SOPs and work instructions using Markdown, Git branch protections, and PR approvals.
